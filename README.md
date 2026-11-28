@@ -37,3 +37,6 @@ Log in as User A, upload a PDF, then log in as User B: User B cannot see any of 
 - **Streaming tool-call status**: the agent shows live status such as "Reading your notes…"
 - **Shareable quiz links**: random UUID links, owner can stop sharing, public visitors get server-side scoring, rate-limited by IP
 - **Groundedness evaluator**: a judge model scores each answer 1–5 against its sources (on demand, cached, Zod-validated)
+
+****Demo Video****
+https://drive.google.com/https://drive.google.com/file/d/1svNNNTvj7mJbtCQbHrimbyd6XNEZCmoP/view?usp=sharing
