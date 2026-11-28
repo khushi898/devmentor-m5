@@ -39,4 +39,4 @@ Log in as User A, upload a PDF, then log in as User B: User B cannot see any of 
 - **Groundedness evaluator**: a judge model scores each answer 1–5 against its sources (on demand, cached, Zod-validated)
 
 ****Demo Video****
-https://drive.google.com/https://drive.google.com/file/d/1svNNNTvj7mJbtCQbHrimbyd6XNEZCmoP/view?usp=sharing
+https://drive.google.com/file/d/1svNNNTvj7mJbtCQbHrimbyd6XNEZCmoP/view?usp=sharing
