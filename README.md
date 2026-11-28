@@ -29,4 +29,11 @@ Log in as User A, upload a PDF, then log in as User B: User B cannot see any of 
 
 ### Authentication and multi-user data
 - Register and log in with **bcrypt** password hashing and **JWT** (7-day expiry)
-- Protected routes on the **frontend** (`ProtectedRoute`) and the **API** (`
+- Protected routes on the **frontend** (`ProtectedRoute`) and the **API** 
+
+### Stretch goals (all five)
+- **Spaced repetition**: Leitner boxes 1–5; correct cards return after 1, 2, 4, 7 or 14 days, missed cards go back to box 1
+- **Hybrid search**: semantic + BM25 keyword search merged with reciprocal rank fusion, gated by the semantic relevance threshold
+- **Streaming tool-call status**: the agent shows live status such as "Reading your notes…"
+- **Shareable quiz links**: random UUID links, owner can stop sharing, public visitors get server-side scoring, rate-limited by IP
+- **Groundedness evaluator**: a judge model scores each answer 1–5 against its sources (on demand, cached, Zod-validated)
